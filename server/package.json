@@ -1,0 +1,21 @@
+{
+  "name": "production-mgmt-server",
+  "version": "1.0.0",
+  "description": "宸ヤ笟浜掕仈缃戠敓浜ф暟鎹鐞嗗钩鍙?- 鍚庣",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "simulator": "node src/simulator/deviceSimulator.js"
+  },
+  "dependencies": {
+    "@vercel/node": "^5.8.17",
+    "aedes": "^0.51.1",
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "mqtt": "^5.10.0",
+    "sql.js": "^1.10.0",
+    "ws": "^8.18.0",
+    "xlsx": "^0.18.5"
+  }
+}
